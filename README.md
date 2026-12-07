@@ -11,7 +11,7 @@ Proyecto desarrollado con fines educativos y de práctica. Puedes añadir un arc
     </td>
     <td valign="middle">
       <strong><code>@author JamesRios</code></strong><br>
-      Programador en desarrollo | Autor de este proyecto | <strong> Study Tracker </strong>.
+      Programador en desarrollo | Autor de este proyecto | <strong> Java Application 03 - LABORATORIO </strong>.
       <br><br>
       <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
     </td>
